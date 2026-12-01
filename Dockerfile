@@ -17,7 +17,7 @@ COPY . .
 
 RUN make
 
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips-builder@sha256:ca88a72787e003132002a7dbcae88926dc1c80408c8a99e1b9d7b8d99a94539f
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips-builder@sha256:2b047fc43836303e277b5ad498065953a0f0ca6b455b6c86520f0fa7a6c2d64d
 
 WORKDIR /
 
