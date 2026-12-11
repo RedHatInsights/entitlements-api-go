@@ -10,10 +10,9 @@
   // Policy: patch and minor updates of the ecosystems below merge on their own once
   // the required checks pass. Majors stay on manual review unless a rule names them.
   // MintMaker docs: https://konflux-ci.dev/docs/mintmaker/user/
-  // Renovate merges each PR itself, on the first run where GitHub allows the merge:
-  // GitHub's auto-merge feature never completes when a bypass actor is what satisfies
-  // the approval rule, so it stays off.
-  "platformAutomerge": false,
+  // GitHub merges each PR as soon as its required checks pass, since Konflux is in the exempt
+  // list
+  "platformAutomerge": true,
   // Every check on the PR must be green first, required or not.
   "ignoreTests": false,
   "postUpdateOptions": [
