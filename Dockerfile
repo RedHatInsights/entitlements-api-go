@@ -2,7 +2,7 @@
 # Use go-toolset as the builder image
 # Once built, copys GO executable to a smaller image and runs it from there
 
-FROM registry.access.redhat.com/hi/go:1.27.5-fips-builder@sha256:8226f070f19a5351e7ecf4e2b0af7642a818bd12d77b42c685292620d6fa71dd as builder
+FROM registry.access.redhat.com/hi/go:1.27.5-fips-builder@sha256:aa6169c573fe056c317ecd61cb4ca82ea4f7e8e0ef1fb6265817897249b0e95e as builder
 
 WORKDIR /go/src/app
 
